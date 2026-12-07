@@ -3,7 +3,7 @@
 This is a capstone project for DS150
 
 - **Source:** Collection of .csv files from nflverse, merged into one single .csv file
-- **File:** `nfl_qb_team_starters_2002_2024_with_team_playoff_results`
+- **File:** `nfl_qb_team_starters_2002_2024_with_team_playoff_results.csv`
 - **Rows:** 
 - **Key columns:** age, income, target
 
