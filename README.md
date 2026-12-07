@@ -2,10 +2,10 @@
 
 This is a capstone project for DS150
 
-- **Source:** Collection of .csv files from nflverse, merged into one single .csv file
+- **Source:** Collection of .csv files with quarterback season statistics (years 2002-2024) from nflverse, merged into one single .csv file
 - **File:** `nfl_qb_team_starters_2002_2024_with_team_playoff_results.csv`
 - **Rows:** 
-- **Key columns:** age, income, target
+- **Key columns:** player_name, td_int, completion_percentage, passer_rating, reg_szn_wins, reg_szn_losses, team_season_result
 
 ## How to Run
 
