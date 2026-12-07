@@ -7,7 +7,7 @@ This is a capstone project for DS150
 - **Rows:** 
 - **Key columns:** age, income, target
 
-- ## How to Run
+## How to Run
 
 1. Clone this repository
 2. Open `analysis.ipynb` in Jupyter or VS Code (open in your local computer if you have Python and Jupyter; otherwise use OpenonDemand Jupyter app)
