@@ -1,12 +1,8 @@
 # Influence of NFL Quarterback Performance on Overall Team Success
 
-Tyler Underwood
-This is a capstone project for DS150
+## Tyler Underwood
 
-- **Source:** Collection of .csv files with all starting quarterback season statistics and team playoff results (years 2002-2024) from nflverse, merged into one single .csv file
-- **File:** `nfl_qb_team_starters_2002_2024_with_team_playoff_results.csv`
-- **Rows:** 753
-- **Key columns:** player_name, td_int, completion_percentage, passer_rating, reg_szn_wins, reg_szn_losses, team_season_result
+This is a capstone project for DS150
 
 # Introduction
 
