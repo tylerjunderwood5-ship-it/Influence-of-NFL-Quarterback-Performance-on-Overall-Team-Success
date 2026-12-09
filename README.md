@@ -17,7 +17,7 @@ success.
 
 # Problem Statement
 
-Do teams with higher-performing quarterbacks win more games?
+Do teams with higher-performing quarterbacks have more success?
 Which specific statistics are most strongly associated with team success? 
 
 # Data Source
