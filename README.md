@@ -21,5 +21,9 @@ Are NFL teams with higher-performing quarterbacks more successful? If so, which 
 
 # Data Source
 
-This project uses a collection of .csv files obtained from nflverse. These files include all NFL players and their statistics from the years 2002-2024, as well as their team's playoff results (Missed Playoffs, Wild Card, Divisional Round, Conference Championship, Super Bowl Runner-Up, Super Bowl Champion). These files were merged together and cleaned with the assistance of Artificial Intelligence agents Microsoft Copilot and ChatGPT to show only quarterbacks who played the most games for their team in each season (considered "starters") and their quarterback-specific statistics. These statistics include games played, passing attempts, passing yards, passing touchdowns, td/int, passer rating, wins as a starter, losses as a starter, etc. In this project, this resulting file will be filtered, 
-cleaned, grouped, merged, etc. in ways which answer the Problem Statement.
+This project uses a collection of .csv files obtained from nflverse. These files include all NFL players and their statistics from the years 2002-2024, as well as their team's playoff results (Missed Playoffs, Wild Card, Divisional Round, Conference Championship, Super Bowl Runner-Up, Super Bowl Champion). These files were merged together and cleaned with the assistance of Artificial Intelligence agents Microsoft Copilot and ChatGPT to show only quarterbacks who played the most games for their team in each season (considered "starters") and their quarterback-specific statistics. These statistics include games played, passing attempts, passing yards, passing touchdowns, td/int, passer rating, wins as a starter, losses as a starter, etc.
+
+# Approach
+
+<p align="center">
+<img src=""C:\Users\tyler\OneDrive - UW-Eau Claire\Documents\GitHub\datascience_project\Influence of NFL Quarterback Performance on Overall Team Success\Dataset.png"" />
