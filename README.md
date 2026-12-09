@@ -26,4 +26,4 @@ This project uses a collection of .csv files obtained from nflverse. These files
 # Approach
 
 <p align="center">
-<img src="C:\Users\tyler\OneDrive - UW-Eau Claire\Documents\GitHub\datascience_project\Influence of NFL Quarterback Performance on Overall Team Success\Dataset.png" />
+<img src="Dataset.png" />
