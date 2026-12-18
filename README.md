@@ -42,3 +42,10 @@ The data collected will be cleaned before being analyzed. Then, calculations of
 correlations between quarterback statistics and team success will be completed and 
 visualized. 
 
+# Deliverables
+
+• Well-documented Jupyter Notebooks with code demonstrating data collection, cleaning, analysis, and visualization
+
+• Microsoft PowerPoint Presentation highlighting problem statement, explaining data collection and coding process, findings and visualizations, challenges faced and opportunities for future work
+
+• Three-page report of entire project
