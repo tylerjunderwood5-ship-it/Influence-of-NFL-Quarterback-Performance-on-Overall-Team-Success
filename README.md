@@ -48,4 +48,4 @@ visualized.
 
 • Microsoft PowerPoint Presentation highlighting problem statement, explaining data collection and coding process, findings and visualizations, challenges faced and opportunities for future work
 
-• Three-page report of entire project
+• Three-page (minimum) report of entire project
